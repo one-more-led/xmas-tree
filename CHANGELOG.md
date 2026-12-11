@@ -7,6 +7,31 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.22
+2026-12-10
+
+- Motion sensor: "Stay on after motion" is now 5, 10 or 30 minutes or 1 hour. The 1 minute choice is gone; a
+  tree that was set to 1 minute keeps it until another choice is picked.
+- Motion sensor: the three buttons are now named "Wake", "Play a song" and "Change theme". They do the same
+  as before.
+- Time zones for Canada: Toronto is named with Eastern, British Columbia and Yukon with Arizona (no clock
+  change), and new are Newfoundland (half-hour zone), Manitoba (Winnipeg) and Saskatchewan, Alberta. British
+  Columbia, Alberta and Manitoba are listed without a clock change, as the 2026 time zone data has them.
+- Clock: three more time zones: Beirut, with its own daylight saving dates; Saudi Arabia, Kuwait,
+  Qatar, Bahrain; and UAE, Oman (Dubai).
+- Config says things once: "Your songs" has the button "Add or remove", "Wi-Fi" has "Settings", and "Reset to
+  defaults" has "Reset". The lines of text that repeated the headings are gone; what a reset erases and keeps
+  is still asked before it happens.
+- Config: the "Clock" card is now "Time zone" and holds only the list of zones.
+- New, off as the tree comes: "Show the real lights" on the settings page (typed address `/settings`). With
+  it on, the tree picture on the main page shows the colours the tree is sending to its LEDs, refreshed about
+  five times a second, where it otherwise shows an imitation. It shows what is sent, so an LED that is broken
+  still looks lit in the picture. Reset to defaults keeps the choice.
+- Config: the user manual is now a small "User manual" pill, without its own card or text. On the home Wi-Fi
+  it opens the manual as a PDF from the internet, shown by itself. "Release notes" under Technical info opens
+  from the same place. The tree itself keeps only the steps for connecting it
+  (page `/manual`), which is what the pill opens while the tree is on its own network, XmasTree.
+
 ## 1.2.21
 2026-12-10
 
@@ -240,7 +265,7 @@ Security review. No change to how the tree is used.
   actually written), with a spinner. Before, it jumped to 100% at once.
 - **"Done" means done.** The page says "Done" only after the new version has run for 30 seconds and the tree
   has kept it. Before, it could report the old version although the update had worked.
-- For builders: `./publish.sh` publishes a version to the public repository `NabilHas/xmas-tree-firmware`;
+- For builders: `./publish.sh` publishes a version to the public firmware repository;
   the build no longer puts the computer's home folder path into the firmware.
 
 ## 1.1.0
