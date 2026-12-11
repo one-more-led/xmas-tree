@@ -7,6 +7,16 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.24
+2026-12-10
+
+- For testing, without anyone at the tree: the tree can be told to act as if its motion sensor saw someone,
+  a touch pad was pressed, the SD card was pulled out or put back, or time ran faster (a minute in a second,
+  for the stay-on time and the song delay); its clock can be set, and it can be restarted. Its status now
+  also tells what the motion sensor sees and what is on the display. All of it, and "Show the real lights",
+  now works only on a tree its maker has unlocked for testing; on every other tree the switches do not show
+  and none of it can be turned on.
+
 ## 1.2.23
 2026-12-10
 
