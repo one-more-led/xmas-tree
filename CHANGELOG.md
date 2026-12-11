@@ -7,6 +7,12 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.2.23
+2026-12-10
+
+- The tree now asks for updates at the firmware's new address. Trees on older versions keep working: the
+  old address forwards to the new one.
+
 ## 1.2.22
 2026-12-10
 
