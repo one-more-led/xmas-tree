@@ -7,6 +7,19 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.3.0
+2026-12-12
+
+- A new page for phones and computers: themes, music and brightness on Home; songs, colours and effects,
+  settings and setup one tap away.
+- All songs shows the title and artist.
+- The tree picture on the page shows what the tree's lights are doing.
+- Stop is now Pause: Play goes on where the song was.
+- Icy has moving stripes, like Candy Cane.
+- The greeting on the display stops for a second before the second line follows.
+- Fixed: the light check and the LED test page, broken since 1.2.24.
+- Small security and reliability fixes.
+
 ## 1.2.24
 2026-12-10
 
