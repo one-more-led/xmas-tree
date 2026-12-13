@@ -5,7 +5,15 @@ made. `./publish.sh` takes a version's section from this file as the notes of th
 to publish a version that has no section. This file is public: write it for someone using a tree, without
 notes on who asked for what (those belong in commit messages and `TODO.md`).
 
-Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
+What the tree does, line by line, is in `SPEC.md`. Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
+
+## 1.3.1
+2026-12-13
+
+- "Change the theme" waits for the "Stay on after motion" time to run out. The theme stays the same while people
+  are around; the next visitor gets a new one.
+- Blink is half as fast. On the tree the blinking lights change to the base's colour instead of going dark.
+- An update over the internet stops the music before it starts, so it has more memory to work with.
 
 ## 1.3.0
 2026-12-12
