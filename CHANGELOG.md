@@ -7,6 +7,24 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 What the tree does, line by line, is in `SPEC.md`. Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.3.2
+2026-12-13
+
+- New: "Keep playing" (Songs, Settings, and on the tree's own menu). On: when a song ends, another one starts. Off: the
+  tree plays one song and stops.
+- With Keep playing on, "Start a new song" says when: right away, or every 5, 10, 15 or 30 minutes or every hour,
+  counted from the start of the last song. This takes the place of "After a song ends, play another", which counted
+  from the end of the song and could not play songs back to back. A tree that was set to 5 minutes or more keeps
+  playing; one set to Never plays one song and stops, as before.
+- "Change the theme" when someone walks by works with Music Sync on too: the theme showing while no music plays changes,
+  and Music Sync stays on.
+- Tapping a colour or effect that is already selected no longer replaces your Custom theme with the theme showing.
+- Blink on the tree uses only the colour chosen for the tree: the blinking lights go dark and come back, as before
+  1.3.1. It keeps the slower speed.
+- A tree left on for more than 24 days without playing a song starts one on motion again, and one left on that long
+  without an SD card notices a card put in. Before, both needed a restart (the first also worked again after
+  playing a song).
+
 ## 1.3.1
 2026-12-13
 
