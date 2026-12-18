@@ -7,6 +7,17 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 What the tree does, line by line, is in `SPEC.md`. Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.3.3
+2026-12-18
+
+- For finding faults: a tree its maker has unlocked for testing keeps a log of what happens on its SD card, in the
+  folder `/Logs`. Every other tree writes no log.
+- While the next song is waiting to start, the page names it: "Next: Jingle Bells in 3:20". Before, it only said
+  "Next song in 3:20". The next button plays that song.
+- Warm White has a white (silver) star and base.
+- Blink on the tree has its second colour back: the blinking lights change to the base's colour. To blink in one
+  colour, give the base the tree's colour or turn it Off; then they go dark instead.
+
 ## 1.3.2
 2026-12-13
 
