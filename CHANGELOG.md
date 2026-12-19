@@ -7,6 +7,14 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 What the tree does, line by line, is in `SPEC.md`. Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.3.4
+2026-12-19
+
+- The player on the page says what it is doing: "Playing" with the artist and the time left, or "Playing next, in 3:20"
+  under the name of the song that comes next. With no song playing or due it says "Ready to play" in place of
+  "Nothing playing".
+- While the page names the next song, Play starts that song. Before, it played the last one again.
+
 ## 1.3.3
 2026-12-18
 
