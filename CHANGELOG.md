@@ -7,6 +7,16 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 What the tree does, line by line, is in `SPEC.md`. Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.3.5
+2026-12-20
+
+- SD card: one missed answer no longer loses the card. The tree tries for 12 seconds to get it back before it says
+  "No SD card", and keeps the song list meanwhile. With Keep playing on, the music then goes on by itself.
+- SD card: the tree no longer checks the card while a song plays. A card pulled out during a song shows once the
+  music stops.
+- Setup has a new button, "Restart the tree". It then says whether the tree found its SD card.
+- Technical info shows the last SD card fault: when it happened, what went wrong and whether the card came back.
+
 ## 1.3.4
 2026-12-19
 
