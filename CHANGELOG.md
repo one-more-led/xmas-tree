@@ -7,6 +7,12 @@ notes on who asked for what (those belong in commit messages and `TODO.md`).
 
 What the tree does, line by line, is in `SPEC.md`. Ideas and open work are in `TODO.md`; measurements of the hardware are in `HARDWARE.md`.
 
+## 1.3.6
+2026-12-22
+
+- Display: a greeting too long to fit (more than 10 characters) now scrolls straight through. Before, it stopped for a
+  second near its end, which looked like a stutter. A shorter greeting still stops in the middle for a second.
+
 ## 1.3.5
 2026-12-20
 
